@@ -23,5 +23,5 @@ uv run main.py --steps 1 --n-entities 16 --world-description "..."
 Or use the interactive cli
 
 ```bash
-v run cyberia --n-entities 16 --debug --world-description "..."
+uv run cyberia --n-entities 16 --debug --world-description "..."
 ```
